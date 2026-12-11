@@ -41,3 +41,6 @@ This project demonstrates Python programming, file handling, API integration, Nu
 3. Used NumPy for numerical calculations.
 4. Used Pandas for data cleaning and departmental analysis.
 5. Created visualizations and documented the analysis in Jupyter Notebook.
+## Branch Information
+
+This project is maintained on the feature analysis branch.
