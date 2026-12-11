@@ -1,7 +1,7 @@
-# Week 1 – Python & Data Engineering Assessment
+# Week 1 - Python and Data Engineering Assessment
 
 ## Project Overview
-This project demonstrates Python programming, file handling, API integration, NumPy, Pandas, data cleaning, data analysis, visualization, and Git version control.
+This project demonstrates Python programming, file handling, API integration, NumPy, Pandas, data cleaning, analysis, visualization, and Git version control.
 
 ## Technologies Used
 - Python
@@ -12,6 +12,7 @@ This project demonstrates Python programming, file handling, API integration, Nu
 - Jupyter Notebook
 - Git and GitHub
 
+ feature/analysis
 ## Project Structure
 - `data/` – Employee and department datasets
 - `notebooks/` – Jupyter analysis notebook
@@ -42,5 +43,11 @@ This project demonstrates Python programming, file handling, API integration, Nu
 4. Used Pandas for data cleaning and departmental analysis.
 5. Created visualizations and documented the analysis in Jupyter Notebook.
 ## Branch Information
+
+This project is maintained on the feature analysis branch.
+
+## Branch Information
+
+This project is maintained on the main branch.
 
 This project is maintained on the feature analysis branch.
